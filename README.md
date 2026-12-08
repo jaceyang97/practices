@@ -6,11 +6,11 @@
 
 **An ongoing archive of generative art — drawn with code.**
 
-<sub>86 standalone sketches in p5.js and three.js.</sub>
+<sub>88 standalone sketches in p5.js and three.js.</sub>
 
 <br>
 
-![pieces](https://img.shields.io/badge/sketches-86-1f6feb?style=flat-square)
+![pieces](https://img.shields.io/badge/sketches-88-1f6feb?style=flat-square)
 ![p5.js](https://img.shields.io/badge/p5.js-ED225D?style=flat-square&logo=p5dotjs&logoColor=white)
 ![three.js](https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![license](https://img.shields.io/badge/license-MIT-3fb950?style=flat-square)
@@ -169,6 +169,10 @@ Recreations and source-based studies use **Tribute to Artist: Work**. Tutorial, 
   <tr>
     <td align="center" valign="top" width="33.33%"><a href="artworks/p85.js" title="Tribute to Agnes Martin: With My Back to the World"><img src="assets/gallery/p85.webp" width="260" alt="Tribute to Agnes Martin: With My Back to the World"></a><br><a href="artworks/p85.js" title="Tribute to Agnes Martin: With My Back to the World"><b>Tribute to Agnes Martin: With My Back to the World</b></a><br><sub>p85 · after Agnes Martin, 1997</sub></td>
     <td align="center" valign="top" width="33.33%"><a href="artworks/p86.js" title="Tribute to Agnes Martin: Untitled #6"><img src="assets/gallery/p86.webp" width="260" alt="Tribute to Agnes Martin: Untitled #6"></a><br><a href="artworks/p86.js" title="Tribute to Agnes Martin: Untitled #6"><b>Tribute to Agnes Martin: Untitled #6</b></a><br><sub>p86 · after Agnes Martin, 2003</sub></td>
+    <td align="center" valign="top" width="33.33%"><a href="artworks/p87.js" title="Tribute to Peter Struycken: Structure XXXIX-'67"><img src="assets/gallery/p87.webp" width="260" alt="Tribute to Peter Struycken: Structure XXXIX-'67"></a><br><a href="artworks/p87.js" title="Tribute to Peter Struycken: Structure XXXIX-'67"><b>Tribute to Peter Struycken: Structure XXXIX-'67</b></a><br><sub>p87 · after Peter Struycken, 1967</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33.33%"><a href="artworks/p123.js" title="Tribute to Rachel Duckhouse: Engineered Water - Twyla"><img src="assets/gallery/p123.webp" width="260" alt="Tribute to Rachel Duckhouse: Engineered Water - Twyla"></a><br><a href="artworks/p123.js" title="Tribute to Rachel Duckhouse: Engineered Water - Twyla"><b>Tribute to Rachel Duckhouse: Engineered Water - Twyla</b></a><br><sub>p123 · after Rachel Duckhouse</sub></td>
   </tr>
 </table>
 
@@ -209,6 +213,8 @@ The archive includes recreations, tutorial studies, and style tributes. The orig
 - **Tribute to Agnes Martin: Starlight** — after Agnes Martin, 1963 &nbsp;`p84` · [study notes](artworks/p84-study.md)
 - **Tribute to Agnes Martin: With My Back to the World** — after Agnes Martin, 1997 &nbsp;`p85` · [study notes](artworks/p85-study.md)
 - **Tribute to Agnes Martin: Untitled #6** — after Agnes Martin, 2003 &nbsp;`p86` · [study notes](artworks/p86-study.md)
+- **Tribute to Peter Struycken: Structure XXXIX-'67** — after Peter Struycken, 1967 &nbsp;`p87` · [Museum Boijmans Van Beuningen](https://www.boijmans.nl/en/collection/artworks/3837/structure-xxxix-67)
+- **Tribute to Rachel Duckhouse: Engineered Water - Twyla** — after Rachel Duckhouse &nbsp;`p123` · [reference image](https://x.com/trojan_norse/status/2129892561732919378) · [artist's portfolio](https://www.rachelduckhouse.co.uk/)
 
 The early sketches (`p0`–`p30`) follow exercises from Tim Holman's *Speedrunning through p5.js* talk.
 
@@ -239,7 +245,7 @@ Selection and filters stay in the URL across refreshes, and Workshop remembers t
 
 <br>
 
-- Sketches live in [`artworks/`](artworks/) as vanilla p5.js / three.js scripts (`p0.js` … `p86.js`).
+- Sketches live in [`artworks/`](artworks/) as numbered vanilla p5.js / three.js scripts.
 - A small Vite plugin scans that folder and auto-generates the gallery manifest — adding a file is all it takes.
 - Titles and source credits live in [`artworks/catalog.json`](artworks/catalog.json). The gallery reads them automatically; run `npm run titles:sync` after editing the catalog to synchronize README labels and standalone sketch title comments.
 - The thumbnails above are rendered headlessly straight from the live sketches (see [`scripts/capture_gallery.py`](scripts/capture_gallery.py)).

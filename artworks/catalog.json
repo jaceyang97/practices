@@ -495,5 +495,20 @@
     "kind": "artwork-study",
     "year": "2003",
     "source": "https://www.christies.com/en/lot/lot-6509419"
+  },
+  "p87.js": {
+    "name": "Structure XXXIX-'67",
+    "tributeTo": "Peter Struycken",
+    "kind": "artwork-study",
+    "year": "1967",
+    "medium": "Paint on perspex",
+    "source": "https://www.boijmans.nl/en/collection/artworks/3837/structure-xxxix-67"
+  },
+  "p123.js": {
+    "name": "Engineered Water - Twyla",
+    "tributeTo": "Rachel Duckhouse",
+    "kind": "artwork-study",
+    "medium": "Etching",
+    "source": "https://x.com/trojan_norse/status/2129892561732919378"
   }
 }
