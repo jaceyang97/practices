@@ -518,5 +518,10 @@
     "year": "1969",
     "medium": "Acrylic on panel",
     "source": "https://www.sothebys.com/en/buy/auction/2024/contemporary-discoveries-2/untitled-15"
+  },
+  "p125.js": {
+    "name": "How life looks now",
+    "tributeTo": "Richard Nadler",
+    "kind": "artwork-study"
   }
 }
