@@ -523,5 +523,17 @@
     "name": "How life looks now",
     "tributeTo": "Richard Nadler",
     "kind": "artwork-study"
+  },
+  "p126.js": {
+    "name": "How life looks now — Shanghai",
+    "tributeTo": "Richard Nadler",
+    "kind": "artwork-study",
+    "note": "A city variation after the supplied How life looks now series."
+  },
+  "p127.js": {
+    "name": "How life looks now — Beijing",
+    "tributeTo": "Richard Nadler",
+    "kind": "artwork-study",
+    "note": "A city variation after the supplied How life looks now series."
   }
 }

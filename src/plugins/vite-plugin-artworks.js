@@ -10,14 +10,13 @@ export function artworksManifestPlugin() {
   const artworksDir = path.resolve('artworks')
   const manifestPath = path.resolve('src/artworks-manifest.js')
 
+  const listArtworkFiles = () => fs.readdirSync(artworksDir).filter(file => /^p\d+\.js$/.test(file))
+
   function generateManifest() {
     try {
-      const files = fs.readdirSync(artworksDir)
       const catalog = readArtworkCatalog()
       
-      // Filter for p*.js files and extract IDs
-      const artworks = files
-        .filter(file => /^p\d+\.js$/.test(file))
+      const artworks = listArtworkFiles()
         .map(file => {
           const id = parseInt(file.match(/^p(\d+)\.js$/)[1])
           const title = catalog[file] ? artworkTitle(catalog[file], catalog) : file
@@ -74,6 +73,17 @@ export const getArtworkCount = () => {
     // Generate on dev server start
     buildStart() {
       generateManifest()
+    },
+
+    // The iframe loads classic scripts by URL, outside Vite's module graph.
+    generateBundle() {
+      for (const file of listArtworkFiles()) {
+        this.emitFile({
+          type: 'asset',
+          fileName: 'artworks/' + file,
+          source: fs.readFileSync(path.join(artworksDir, file)),
+        })
+      }
     },
 
     // Watch for changes in artworks folder during dev
