@@ -6,7 +6,7 @@ Art studies in p5.js and three.js. Drawn with AI-generated code.
 
 [Personal gallery](https://www.jaceyang.com/practices/) · [MIT license](LICENSE)
 
-<a href="artworks/p127.js"><img src="assets/gallery/p127.webp" width="24%" alt="Tribute to Richard Nadler: How life looks now — Beijing"></a><a href="artworks/p126.js"><img src="assets/gallery/p126.webp" width="24%" alt="Tribute to Richard Nadler: How life looks now — Shanghai"></a><a href="artworks/p125.js"><img src="assets/gallery/p125.webp" width="24%" alt="Tribute to Richard Nadler: How life looks now"></a><a href="artworks/p124.js"><img src="assets/gallery/p124.webp" width="24%" alt="Tribute to Julian Stanczak: Untitled #15"></a>
+<a href="artworks/p127.js"><img src="assets/gallery/p127.webp" width="24%" alt="Tribute to Richard Nadler: How life looks now — Beijing"></a><a href="artworks/p126.js"><img src="assets/gallery/p126.webp" width="24%" alt="Tribute to Richard Nadler: Collective Pulse"></a><a href="artworks/p125.js"><img src="assets/gallery/p125.webp" width="24%" alt="Tribute to Richard Nadler: How life looks now"></a><a href="artworks/p124.js"><img src="assets/gallery/p124.webp" width="24%" alt="Tribute to Julian Stanczak: Untitled #15"></a>
 
 </div>
 
@@ -19,7 +19,7 @@ Art studies in p5.js and three.js. Drawn with AI-generated code.
 <table>
   <tr>
     <td align="center" valign="top" width="33.33%"><a href="artworks/p127.js" title="Tribute to Richard Nadler: How life looks now — Beijing"><img src="assets/gallery/p127.webp" width="260" alt="Tribute to Richard Nadler: How life looks now — Beijing"></a><br><a href="artworks/p127.js" title="Tribute to Richard Nadler: How life looks now — Beijing"><b>Tribute to Richard Nadler: How life looks now — Beijing</b></a><br><sub>p127 · after Richard Nadler</sub></td>
-    <td align="center" valign="top" width="33.33%"><a href="artworks/p126.js" title="Tribute to Richard Nadler: How life looks now — Shanghai"><img src="assets/gallery/p126.webp" width="260" alt="Tribute to Richard Nadler: How life looks now — Shanghai"></a><br><a href="artworks/p126.js" title="Tribute to Richard Nadler: How life looks now — Shanghai"><b>Tribute to Richard Nadler: How life looks now — Shanghai</b></a><br><sub>p126 · after Richard Nadler</sub></td>
+    <td align="center" valign="top" width="33.33%"><a href="artworks/p126.js" title="Tribute to Richard Nadler: Collective Pulse"><img src="assets/gallery/p126.webp" width="260" alt="Tribute to Richard Nadler: Collective Pulse"></a><br><a href="artworks/p126.js" title="Tribute to Richard Nadler: Collective Pulse"><b>Tribute to Richard Nadler: Collective Pulse</b></a><br><sub>p126 · after Richard Nadler</sub></td>
     <td align="center" valign="top" width="33.33%"><a href="artworks/p125.js" title="Tribute to Richard Nadler: How life looks now"><img src="assets/gallery/p125.webp" width="260" alt="Tribute to Richard Nadler: How life looks now"></a><br><a href="artworks/p125.js" title="Tribute to Richard Nadler: How life looks now"><b>Tribute to Richard Nadler: How life looks now</b></a><br><sub>p125 · after Richard Nadler</sub></td>
   </tr>
   <tr>

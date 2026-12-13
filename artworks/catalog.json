@@ -525,10 +525,11 @@
     "kind": "artwork-study"
   },
   "p126.js": {
-    "name": "How life looks now — Shanghai",
+    "name": "Collective Pulse",
     "tributeTo": "Richard Nadler",
     "kind": "artwork-study",
-    "note": "A city variation after the supplied How life looks now series."
+    "note": "A Shanghai variation inspired by Richard Nadler’s Collective Pulse collection, including Sunset Tower.",
+    "source": "https://richardnadler.com/prints/sunset-tower/"
   },
   "p127.js": {
     "name": "How life looks now — Beijing",
