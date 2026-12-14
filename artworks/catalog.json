@@ -536,5 +536,13 @@
     "tributeTo": "Richard Nadler",
     "kind": "artwork-study",
     "note": "A city variation after the supplied How life looks now series."
+  },
+  "p128.js": {
+    "name": "Comet",
+    "tributeTo": "Max Ernst",
+    "kind": "artwork-study",
+    "year": "1959",
+    "medium": "Wool tapestry",
+    "source": "https://www.centrepompidou.fr/en/ressources/oeuvre/cKaAoqb"
   }
 }
