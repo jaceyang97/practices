@@ -504,6 +504,247 @@
     "medium": "Paint on perspex",
     "source": "https://www.boijmans.nl/en/collection/artworks/3837/structure-xxxix-67"
   },
+  "p88.js": {
+    "name": "Proun 1 C",
+    "tributeTo": "El Lissitzky",
+    "kind": "artwork-study",
+    "year": "1919"
+  },
+  "p89.js": {
+    "name": "Painterly Architectonic",
+    "tributeTo": "Lyubov Popova",
+    "kind": "artwork-study",
+    "year": "1917",
+    "medium": "Oil on canvas"
+  },
+  "p90.js": {
+    "name": "Program Drawing to Determine the Alignment of Full Tones",
+    "tributeTo": "Richard Landis",
+    "kind": "artwork-study",
+    "year": "1967",
+    "medium": "Color pencil on paper"
+  },
+  "p91.js": {
+    "name": "Desde un sector (From a Sector)",
+    "tributeTo": "Tomás Maldonado",
+    "kind": "artwork-study",
+    "year": "1953",
+    "medium": "Oil on canvas"
+  },
+  "p92.js": {
+    "name": "Work No. 057",
+    "tributeTo": "Emma Kunz",
+    "kind": "artwork-study",
+    "medium": "Pencil and crayon on graph paper"
+  },
+  "p93.js": {
+    "name": "RGB Drawing 3",
+    "tributeTo": "Mark Barrow",
+    "kind": "artwork-study",
+    "medium": "Colored pencil on paper",
+    "year": "2012"
+  },
+  "p94.js": {
+    "name": "Physichromie No. 668",
+    "tributeTo": "Carlos Cruz-Diez",
+    "kind": "artwork-study",
+    "medium": "Acrylic on wood and plastic",
+    "year": "1973"
+  },
+  "p95.js": {
+    "name": "Red Squares on Black",
+    "tributeTo": "Almir Mavignier",
+    "kind": "artwork-study",
+    "medium": "Oil on canvas",
+    "year": "1967"
+  },
+  "p96.js": {
+    "name": "Untitled, from the Dürer Hase Digital series",
+    "tributeTo": "Herbert W. Franke",
+    "kind": "artwork-study",
+    "medium": "Inkjet plot on paper",
+    "year": "1973"
+  },
+  "p97.js": {
+    "name": "Sun, from Atlas of Astronomy",
+    "tributeTo": "Alexander Keith Johnston",
+    "kind": "artwork-study",
+    "medium": "Book illustration",
+    "year": "1869"
+  },
+  "p98.js": {
+    "name": "Cross Pattern",
+    "tributeTo": "Frank Stella",
+    "kind": "artwork-study",
+    "medium": "Alkyd on canvas",
+    "year": "1960"
+  },
+  "p99.js": {
+    "name": "TMI",
+    "tributeTo": "Leslie Roberts",
+    "kind": "artwork-study",
+    "medium": "Acrylic gouache, ink and graphite on gessoed panel",
+    "year": "2016"
+  },
+  "p100.js": {
+    "name": "CTA 102 II",
+    "tributeTo": "Victor Vasarely",
+    "kind": "artwork-study",
+    "medium": "Screenprint, from the portfolio CTA 102",
+    "year": "1966"
+  },
+  "p101.js": {
+    "name": "Bounding",
+    "tributeTo": "Julian Stanczak",
+    "kind": "artwork-study",
+    "medium": "Acrylic on canvas",
+    "year": "1989"
+  },
+  "p102.js": {
+    "name": "Untitled (May Planet)",
+    "tributeTo": "Helen Lundeberg",
+    "kind": "artwork-study",
+    "medium": "Acrylic on canvas",
+    "year": "1969"
+  },
+  "p103.js": {
+    "name": "SM 33",
+    "tributeTo": "Wojciech Fangor",
+    "kind": "artwork-study",
+    "medium": "Oil on canvas",
+    "year": "1974"
+  },
+  "p104.js": {
+    "name": "Irregular Grid",
+    "tributeTo": "Sol LeWitt",
+    "kind": "artwork-study",
+    "medium": "Gouache on paper",
+    "year": "1999"
+  },
+  "p105.js": {
+    "name": "The earth in space, from The Beauty of the Heavens",
+    "tributeTo": "Charles F. Blunt",
+    "kind": "artwork-study",
+    "medium": "Hand-coloured lithograph",
+    "year": "1842"
+  },
+  "p106.js": {
+    "name": "16 couleurs roses",
+    "tributeTo": "Vera Molnár",
+    "kind": "artwork-study",
+    "medium": "Collage of coloured paper on cardboard",
+    "year": "1996"
+  },
+  "p107.js": {
+    "name": "Bathymetric I",
+    "tributeTo": "Beth Ganz",
+    "kind": "artwork-study",
+    "medium": "Brush and ink on kozo shi",
+    "year": "2013"
+  },
+  "p108.js": {
+    "name": "Orange Blue",
+    "tributeTo": "Ellsworth Kelly",
+    "kind": "artwork-study",
+    "medium": "Oil on canvas",
+    "year": "1957"
+  },
+  "p109.js": {
+    "name": "Animal Forms Reduced to Straight Lines (Fig. 81), from Design in Theory and Practice",
+    "tributeTo": "Ernest A. Batchelder",
+    "kind": "artwork-study",
+    "year": "1910",
+    "medium": "Book illustration"
+  },
+  "p110.js": {
+    "name": "Untitled (Orange and Black)",
+    "tributeTo": "Carmen Herrera",
+    "kind": "artwork-study",
+    "year": "1956",
+    "medium": "Acrylic on canvas"
+  },
+  "p111.js": {
+    "name": "Prakrti (Cosmogony)",
+    "tributeTo": "Sayed Haider Raza",
+    "kind": "artwork-study",
+    "year": "1999",
+    "medium": "Acrylic on canvas"
+  },
+  "p112.js": {
+    "name": "Ondes 156 no. 8",
+    "tributeTo": "Julio Le Parc",
+    "kind": "artwork-study",
+    "year": "1972",
+    "medium": "Acrylic on canvas"
+  },
+  "p113.js": {
+    "name": "Cover for Graphic Design No. 6",
+    "tributeTo": "Kohei Sugiura",
+    "kind": "artwork-study",
+    "year": "1962",
+    "medium": "Offset print (magazine cover)"
+  },
+  "p114.js": {
+    "name": "Quasar",
+    "tributeTo": "Lothar Quinte",
+    "kind": "artwork-study",
+    "year": "1973",
+    "medium": "Screenprint in 13 colours"
+  },
+  "p115.js": {
+    "name": "Tubular steel chair studies, from Möbelbau in Holz, Rohr und Stahl",
+    "tributeTo": "Erich Dieckmann",
+    "kind": "artwork-study",
+    "year": "1931",
+    "medium": "Book illustration (line drawings)"
+  },
+  "p116.js": {
+    "name": "Rhythmic Squares",
+    "tributeTo": "Antonio Asis",
+    "kind": "artwork-study",
+    "year": "1975",
+    "medium": "Acrylic on cardboard"
+  },
+  "p117.js": {
+    "name": "Dazzling II",
+    "tributeTo": "Piero Dorazio",
+    "kind": "artwork-study",
+    "year": "1982",
+    "medium": "Oil on canvas"
+  },
+  "p118.js": {
+    "name": "Schlitzgobelin Rot-Grün (Slit Tapestry Red-Green)",
+    "tributeTo": "Gunta Stölzl",
+    "kind": "artwork-study",
+    "year": "1927–28",
+    "medium": "Cotton, wool, silk and linen"
+  },
+  "p119.js": {
+    "name": "Hommage à Long-Lost Drawing",
+    "tributeTo": "Diana Lange",
+    "kind": "artwork-study",
+    "year": "2014",
+    "medium": "Digital drawing (Processing)"
+  },
+  "p120.js": {
+    "name": "Shift",
+    "tributeTo": "Bridget Riley",
+    "kind": "artwork-study",
+    "year": "1963",
+    "medium": "Emulsion on canvas"
+  },
+  "p121.js": {
+    "name": "Variation No. 719",
+    "tributeTo": "Enzo Mari",
+    "kind": "artwork-study",
+    "year": "1963"
+  },
+  "p122.js": {
+    "name": "The Overlook Press Publication",
+    "tributeTo": "Milton Glaser",
+    "kind": "artwork-study",
+    "year": "1973"
+  },
   "p123.js": {
     "name": "Engineered Water - Twyla",
     "tributeTo": "Rachel Duckhouse",
