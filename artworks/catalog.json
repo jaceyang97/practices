@@ -544,5 +544,31 @@
     "year": "1959",
     "medium": "Wool tapestry",
     "source": "https://www.centrepompidou.fr/en/ressources/oeuvre/cKaAoqb"
+  },
+  "p129.js": {
+    "name": "The Tired Frog I",
+    "tributeTo": "NeatCoolFun",
+    "kind": "artwork-study",
+    "note": "Study 1 of four from the supplied images. The Tired Frog is a series label. The individual title and date are unconfirmed."
+  },
+  "p130.js": {
+    "name": "The Tired Frog II",
+    "tributeTo": "NeatCoolFun",
+    "kind": "artwork-study",
+    "note": "Study 2 of four from the supplied images. The Tired Frog is a series label. The individual title and date are unconfirmed."
+  },
+  "p131.js": {
+    "name": "Man...",
+    "tributeTo": "NeatCoolFun",
+    "kind": "artwork-study",
+    "year": "2021",
+    "source": "https://neatcooolfun.com/products/man-8x10in-matte-print-art-by-neatcoolfun-2021"
+  },
+  "p132.js": {
+    "name": "The Tea is Still Warm",
+    "tributeTo": "NeatCoolFun",
+    "kind": "artwork-study",
+    "year": "2022",
+    "source": "https://neatcooolfun.com/products/the-tea-is-still-warm-8x10in-matte-print-acrylic-artwork-by-neatcoolfun-2022"
   }
 }
